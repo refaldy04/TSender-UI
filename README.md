@@ -1,5 +1,6 @@
-1. Create a basic react/nextjs application
-2. Implement this function
+1. Create a basic react/nextjs application ✅
+2. Connect our wallet, with a nicer connect application
+3. Implement this function
 
 ```javascript
 function airdropERC20(
@@ -10,4 +11,4 @@ function airdropERC20(
     )
 ```
 
-3. Deploy to fleek
+4. Deploy to fleek
